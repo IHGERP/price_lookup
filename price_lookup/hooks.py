@@ -1,5 +1,3 @@
-from . import __version__ as app_version
-
 app_name = "price_lookup"
 app_title = "Price Lookup"
 app_publisher = "Hardik Gadesha"
